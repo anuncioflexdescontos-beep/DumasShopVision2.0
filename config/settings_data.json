@@ -350,7 +350,7 @@
         ],
         "settings": {
           "enable_sticky_header": true,
-          "logo": "shopify://shop_images/Logo_Dumas_Shop_CDR.png",
+          "logo": "shopify://shop_images/Logo_Minimalista_NUVAS_SHOP.png",
           "logo_max_width": 270,
           "mobile_logo_max_width": 170,
           "navigation_menu": "in-cio",
@@ -373,7 +373,7 @@
             "settings": {
               "atendimento_vision": "Central de Atendimento",
               "horario_loja": "seg. à sáb. 09 às 18h",
-              "email_loja": "sac@dumasshop.com",
+              "email_loja": "sacnuvashop@gmail.com",
               "contato_loja": "",
               "botaowhats_rodape": false,
               "num_whats": "54992237352"
@@ -417,9 +417,9 @@
           "qualidesegur": "Qualidade e Segurança",
           "forma_envio": true,
           "seg_qua": true,
-          "Nome_loja": "2017 - 2026 Dumas Shop",
+          "Nome_loja": "2017 - 2026 -  Nuvas Shop",
           "CNPJ_loja": "",
-          "endereco_loja": "Avenida Paulista, 1589 - São Paulo - SP | 01310-200",
+          "endereco_loja": "Avenida Paulista, 15545 - São Paulo - SP | 01310-200",
           "quebra_CNPJ": false,
           "show_country_selector": false,
           "show_locale_selector": false,

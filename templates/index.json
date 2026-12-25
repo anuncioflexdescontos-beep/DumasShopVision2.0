@@ -15,8 +15,8 @@
         "slide-2": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Banner_Dumas_Shop_Desktop_538b29f0-fb29-4b9a-8d67-82515b477339.png",
-            "mobile_image": "shopify://shop_images/Banner_Dumas_Shop_Celular_51ea628a-9682-4ff3-a4fc-33c201d70017.png",
+            "image": "shopify://shop_images/Desktop_02.png",
+            "mobile_image": "shopify://shop_images/Mobile_01.png",
             "text_position": "middle_center",
             "subheading": "",
             "title": "",
@@ -34,8 +34,8 @@
         "slide-1": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Banner_2_Desktop.png",
-            "mobile_image": "shopify://shop_images/Banner_2_Celular.png",
+            "image": "shopify://shop_images/Desktop_01.png",
+            "mobile_image": "shopify://shop_images/Mobile_02.png",
             "text_position": "middle_center",
             "subheading": "",
             "title": "",
