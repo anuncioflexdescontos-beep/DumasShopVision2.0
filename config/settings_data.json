@@ -207,10 +207,10 @@
     "cart_icon": "shopping_cart",
     "cart_show_free_shipping_threshold": true,
     "cart_free_shipping_threshold": "0",
-    "social_facebook": "https://www.facebook.com/profile.php?id=61557863825369",
+    "social_facebook": "",
     "social_twitter": "",
     "social_pinterest": "",
-    "social_instagram": "https://www.instagram.com/dumasshop/",
+    "social_instagram": "",
     "social_vimeo": "",
     "social_tumblr": "",
     "social_youtube": "",
@@ -391,13 +391,6 @@
               "menu": "pol-ticas"
             }
           },
-          "29b6ff39-5293-4635-a65f-836929e8f694": {
-            "type": "social_media",
-            "settings": {
-              "title": "Redes Sociais",
-              "content": ""
-            }
-          },
           "4d4f2dc9-cdca-48d2-b191-7ad758344dc6": {
             "type": "Pagamento-Seguranca",
             "settings": {}
@@ -407,7 +400,6 @@
           "37a4a494-9f3c-439b-88be-94f3f11e4077",
           "c481ffca-02fc-4105-b955-96dd22c8b41c",
           "links_mxKzf6",
-          "29b6ff39-5293-4635-a65f-836929e8f694",
           "4d4f2dc9-cdca-48d2-b191-7ad758344dc6"
         ],
         "settings": {
